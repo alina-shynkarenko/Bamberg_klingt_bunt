@@ -36,7 +36,7 @@ Bamberg ist bunt: in den Farben und in den Klängen. Menschen unterscheiden sich
 
 ## Demo und Screenshots
 
-[Link zur Live-Version]
+https://alina-shynkarenko.github.io/Bamberg_klingt_bunt/
 
 <img width="1280" height="665" alt="image" src="https://github.com/user-attachments/assets/897d005e-bb06-494c-b4ed-0c9407473a77" />
 <img width="1198" height="1030" alt="image" src="https://github.com/user-attachments/assets/8e60eb67-5598-432e-a96a-1f394ecf28ad" />
