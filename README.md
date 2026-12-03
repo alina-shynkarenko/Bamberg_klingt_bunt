@@ -26,15 +26,6 @@ Bamberg ist bunt: in den Farben und in den Klängen. Menschen unterscheiden sich
 - Tone.js (Klangerzeugung, bewusst elektronische Sounds)
 - Daten als JSON, dynamisch geladen
 
-## Entscheidungen im Projekt
-
-Den ersten Prototyp mit einem Force-directed Graph haben wir verworfen: Er war schwer wartbar und hatte viel redundanten Code. Stattdessen nutzen wir fest positionierte Hexagone, ausgelagerte Funktionen und Daten in einer JSON-Datei. Das Ergebnis ist deutlich übersichtlicher und leichter erweiterbar.
-
-Auch die Kommunikation mit den Lesenden war uns wichtig: Es wird vorher angekündigt, wenn Töne kommen, und die Lautstärke lässt sich einstellen.
-
-## Teamprojekt
-
-Entstanden im Team (4 Personen) im Rahmen meines Masterstudiums an der Universität Bamberg.
 
 **Meine Beiträge:**
 - Recherche offizieller Quellen, Auswahl und Extraktion der Daten nach Kategorien
